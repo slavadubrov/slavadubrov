@@ -2,6 +2,8 @@
 
 **Staff AI Systems Engineer · Production AI, agent evaluation & security**
 
+![How I evaluate an AI system. User task, implementation, evaluation.](docs/workflow.svg)
+
 I build AI systems across the full path from retrieval and model serving to agent execution, evaluation, and production infrastructure. My focus is what happens after a promising model output meets a real system.
 
 [Website](https://slavadubrov.com/) · [Selected work](https://slavadubrov.com/work/) · [Writing](https://slavadubrov.com/blog/) · [LinkedIn](https://www.linkedin.com/in/slavadubrov/)
